@@ -17,6 +17,8 @@
 - AEO and GEO: https://premierconnectai.com/aeo-geo/
 - AI agent teams: https://premierconnectai.com/ai-agents/
 - Pricing: https://premierconnectai.com/pricing/
+- AI agents for mineral rights companies (lead sorting, title and acreage research, price checks, follow-up): https://premierconnectai.com/ai-agents/mineral-rights/
+- AI agents for oil and gas firms: https://premierconnectai.com/ai-agents/oil-and-gas/
 - AI visibility for oil and gas, mineral and royalty companies: https://premierconnectai.com/industries/oil-and-gas/
 - AI agents and AI visibility for funded startups: https://premierconnectai.com/industries/startups/
 - AI visibility and AI agents for Texas realtors: https://premierconnectai.com/industries/texas-realtors/
