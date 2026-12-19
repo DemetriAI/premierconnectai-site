@@ -25,6 +25,7 @@
 - AI visibility and AI agents for Texas realtors: https://premierconnectai.com/industries/texas-realtors/
 - AI agents and AI visibility for private equity and hedge funds: https://premierconnectai.com/industries/private-equity-hedge-funds/
 - Firms for oil and gas, compared (written by us): https://premierconnectai.com/compare/oil-and-gas/
+- Hire an agency or build on StackAI? AI agents for an oil and gas back office (written by us): https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/
 - Firms for funded startups, compared (written by us): https://premierconnectai.com/compare/startups/
 - Firms for Texas realtors, compared (written by us): https://premierconnectai.com/compare/texas-realtors/
 - Firms for private equity and hedge funds, compared (written by us): https://premierconnectai.com/compare/private-equity-hedge-funds/
