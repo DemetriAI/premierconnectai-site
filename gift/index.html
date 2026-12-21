@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A private AI Christmas gift from PremierConnect AI</title><meta name="robots" content="noindex">
+<meta name="description" content="Three AI agents Demetri Panagiotou built, tested and put to work. Measured results, real run output, a person approves every send.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--card:#f6f8fa;--ink:#0b0f17;--muted:#4b5563;--line:#e5e7eb;--blue:#0279b8;--blue-soft:#e6f3fa;--ok:#0f7b4a;--hot:#b4441f;--term:#0d1117;--term-ink:#d6dde6;--disp:"Bricolage Grotesque",system-ui,sans-serif;--body:Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--card:#161b22;--ink:#eef1f5;--muted:#a3acb9;--line:#2a313c;--blue:#4cc2ff;--blue-soft:#0f2a3a;--ok:#4ade80;--hot:#ff8a65;--term:#05080c}}
+:root[data-theme="dark"]{--bg:#0d1117;--card:#161b22;--ink:#eef1f5;--muted:#a3acb9;--line:#2a313c;--blue:#4cc2ff;--blue-soft:#0f2a3a;--ok:#4ade80;--hot:#ff8a65;--term:#05080c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:14px;color:var(--muted)}
+header.top b{font-family:var(--disp);color:var(--ink);font-size:16px}
+.hero{padding:40px 0 28px}
+.kicker{font:500 13px var(--mono);color:var(--blue);letter-spacing:.04em}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(34px,7vw,60px);line-height:1.04;margin:10px 0 16px;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:640px;margin:0 0 26px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn:not(.ghost){color:#06131c}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font:800 28px var(--disp);letter-spacing:-.01em}
+.stat span{font-size:13px;color:var(--muted)}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+section.agent{padding:44px 0;border-top:1px solid var(--line)}
+.tag{display:inline-block;font:500 12px var(--mono);padding:3px 10px;border-radius:99px;border:1px solid currentColor;margin-bottom:10px}
+.tag.live{color:var(--ok)}.tag.test{color:var(--blue)}.tag.lab{color:var(--muted)}
+h2{font-family:var(--disp);font-weight:800;font-size:clamp(26px,4.5vw,36px);line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;margin-top:18px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+ul.facts{margin:0;padding:0;list-style:none}
+ul.facts li{padding:10px 0;border-bottom:1px solid var(--line)}
+ul.facts li:last-child{border:0}
+ul.facts b{font-family:var(--disp)}
+.term{background:var(--term);color:var(--term-ink);border-radius:14px;padding:14px 16px;font:13px/1.55 var(--mono);overflow-x:auto;border:1px solid #1f2630;white-space:pre}
+.term .c{color:#7d8794}.term .k{color:#7cc7ff}.term .s{color:#a5e3a1}.term .h{color:#ffab91}
+.term .bar{display:flex;gap:6px;margin-bottom:10px}.term .bar i{width:10px;height:10px;border-radius:50%;background:#2a313c}
+.cap{font-size:12px;color:var(--muted);margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+td.n{font:600 15px var(--mono);text-align:right}
+.how{padding:44px 0;border-top:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+@media (max-width:760px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card b{font-family:var(--disp);font-size:17px;display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+footer{padding:44px 0 60px;border-top:1px solid var(--line)}
+footer h2{margin-bottom:6px}
+.fine{font-size:13px;color:var(--muted)}
+</style></head><body>
+<div class="wrap">
+<header class="top"><b>PremierConnect AI</b><span>Demetri Panagiotou, Austin, TX</span></header>
+
+<div class="hero">
+<div class="kicker">A PRIVATE AI CHRISTMAS GIFT</div>
+<h1>One of these agents, set up on your business, free, before New Year’s.</h1>
+<p class="lead">These are three agents I run inside my own business, with the real numbers from running them. As a thank-you to the people I talked with this year, I’ll set up the one that fits your business on your own website or inbox, free, before New Year’s Day. Reply “gift” and I’ll tell you which one I’d pick for you and why.</p>
+<div class="cta"><a class="btn" href="mailto:demetri@premierconnectai.com?subject=gift">Reply “gift”</a><a class="btn ghost" href="https://www.linkedin.com/in/demetri-panagiotou-719609267/">LinkedIn</a></div>
+<div class="stats">
+<div class="stat"><b>36/37</b><span>real replies sorted the same as my hand check</span></div>
+<div class="stat"><b>14 → 24</b><span>of 37 buyer questions my site now answers</span></div>
+<div class="stat"><b>5/5</b><span>unanswerable questions refused, 0 of 25 wrongly</span></div>
+<div class="stat"><b>&lt;1¢</b><span>to sort 37 replies</span></div>
+</div>
+</div>
+
+<section class="agent">
+<span class="tag live">● RUNNING DAILY SINCE DEC 7</span>
+<h2>Reply sorter: hot replies first, in seconds</h2>
+<p>My cold email campaign gets replies that a simple log files as just "reply". This agent reads each one, maps it to fixed choices, and plain code scores it with a rubric anyone can check. It runs inside my live reply check, before my phone buzzes. If it ever fails, the old alert still fires.</p>
+<div class="two">
+<ul class="facts">
+<li><b>37 real replies</b>, sorted in one run for under 1 cent.</li>
+<li><b>36 of 37</b> matched my own hand check.</li>
+<li><b>Caught a missed meeting.</b> A prospect stuck outside a call had been filed as a normal reply. The sorter put it first.</li>
+<li><b>Can't send anything.</b> A test fails if any agent imports a sending library, and every run has a spending cap.</li>
+</ul>
+<div><div class="term"><div class="bar"><i></i><i></i><i></i></div><span class="c">$ echo "Sounds good, can we talk Tuesday?" \
+    | triage_replies.py --one</span>
+{<span class="k">"intent"</span>: <span class="s">"interested"</span>,
+ <span class="k">"next_step"</span>: <span class="s">"asked_for_call"</span>,
+ <span class="k">"score"</span>: 100,
+ <span class="k">"tier"</span>: <span class="h">"Hot: answer within 3 minutes"</span>}</div>
+<p class="cap">Sample input. The rubric and the output shape are the real ones. Real prospect replies never leave my machine.</p></div>
+</div>
+</section>
+
+<section class="agent">
+<span class="tag test">● TESTED, AND USED ON MY OWN SITE</span>
+<h2>Answer desk: answers from your pages, or says it doesn't know</h2>
+<p>It reads your own pages and answers a buyer’s question only from what they say, with the page it came from. When your site doesn’t answer something, it says so, and that list of gaps is what you fix.</p>
+<div class="two">
+<div><table>
+<tr><th>Measured on a 30-question test</th><th></th></tr>
+<tr><td>Right page in the top 4</td><td class="n">1.00</td></tr>
+<tr><td>Answers backed by their sources (model-judged)</td><td class="n">0.98</td></tr>
+<tr><td>Unanswerable questions refused</td><td class="n">5/5</td></tr>
+<tr><td>Answerable questions wrongly refused</td><td class="n">0/25</td></tr>
+<tr><td>Cost per question</td><td class="n">$0.0003</td></tr>
+</table>
+<p class="cap">Run on Dec 7 against a made-up company built for testing, so no client data is involved.</p></div>
+<ul class="facts">
+<li><b>Then I pointed it at my own business.</b> I gave it the 37 questions buyers had asked me on sales calls. My website could answer 14.</li>
+<li><b>The gaps became one FAQ page.</b> The site now answers 24.</li>
+<li><b>I debugged it on that real data.</b> FAQ answers were buried because chunks mixed several questions. I fixed it and added regression tests, without losing a point on the test above.</li>
+</ul>
+</div>
+</section>
+
+<section class="agent">
+<span class="tag lab">● EXPERIMENT</span>
+<h2>Model Lab: I trained a language model on a laptop, for $0</h2>
+<p>I wanted to know if a business needs its own AI. So I trained a small one on a laptop and tested it against Google’s.</p>
+<div class="two">
+<ul class="facts">
+<li><b>4.3 million parameters</b>, trained on text about a made-up business.</li>
+<li><b>Found a finetuning bug.</b> Scores fell below the base model, to 4 of 20. I traced it to a learning rate that wasn't rescaled for a small batch. One fix took it to 10 of 20.</li>
+<li><b>The lesson I sell on.</b> Google's hosted model, handed the business's facts, got 20 of 20. Most companies don't need their own model. They need a good one that's given their real facts.</li>
+</ul>
+<div><table>
+<tr><th>20 held-out questions</th><th></th></tr>
+<tr><td>Small model, before finetuning</td><td class="n">6</td></tr>
+<tr><td>Small model, finetuned and fixed</td><td class="n">10</td></tr>
+<tr><td>Hosted model, asked cold</td><td class="n">1 to 5</td></tr>
+<tr><td>Hosted model, given the facts</td><td class="n">20</td></tr>
+</table></div>
+</div>
+</section>
+
+<section class="how">
+<h2>How I work with you</h2>
+<div class="grid3">
+<div class="card"><b>Their workflow first</b><p>I map every step of the work by hand before I build. An agent that skips a step the team relies on gets switched off.</p></div>
+<div class="card"><b>Numbers before claims</b><p>Every agent ships with a test set, a cost log per run, and a spending cap. If I can't measure it, I don't say it.</p></div>
+<div class="card"><b>A person approves every send</b><p>Agents draft and sort. People decide. I don't replace your team. I make them unstoppable.</p></div>
+</div>
+</section>
+
+<footer>
+<h2>Claim your gift</h2>
+<p>Reply “gift” to my email or message. You’ll get a short note on which agent fits your business, then I set it up on your real data. No call needed to start, and nothing to buy.</p>
+<div class="cta"><a class="btn" href="mailto:demetri@premierconnectai.com?subject=gift">Reply “gift”</a><a class="btn ghost" href="https://www.linkedin.com/in/demetri-panagiotou-719609267/">LinkedIn</a></div>
+<p class="fine" style="margin-top:22px">Every number on this page comes from a saved run. Ask and I'll walk you through the code and the logs on a call.</p>
+</footer>
+</div>
+</body></html>
