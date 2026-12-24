@@ -1,6 +1,6 @@
 # PremierConnect AI
 
-> AI search visibility (AEO and GEO) and AI agent teams for businesses. Founded by Demetri Panagiotou, Austin, Texas, working with businesses anywhere. Every engagement starts with a free expert audit.
+> PremierConnect AI tests what AI assistants say about a company, fixes what holds it back, and builds AI agent teams, for mid-size and enterprise teams across the United States. Founded by Demetri Panagiotou. Based in Austin, Texas. Every engagement starts with a free expert audit.
 
 ## Services
 - Free expert AI audit: tests how ChatGPT, Claude, Gemini and Perplexity answer the questions your customers ask, reviews what AI can read about your business, and maps where AI agents can work 24/7. Written report included.
@@ -8,12 +8,14 @@
 - AI agent teams: lead intake, follow-up, scheduling and reminders, records that stay current. A person approves anything sent to a customer.
 
 ## Pricing
-- Free expert audit. Monthly plans: $1,000 to $4,000, depending on scope.
+- Free expert audit. Each plan is priced to the work. You get a written scope and a price before you pay anything.
 
 ## Systems we built for ourselves
 - Email outreach agent, AI content team, AEO and GEO audit agent, SMS agent. A custom CRM is in progress.
 
 ## Pages
+- About PremierConnect AI: https://premierconnectai.com/about/
+- The lead desk we run for a mineral and royalty buyer: https://premierconnectai.com/work/mineral-lead-desk/
 - AEO and GEO: https://premierconnectai.com/aeo-geo/
 - AI agent teams: https://premierconnectai.com/ai-agents/
 - Pricing: https://premierconnectai.com/pricing/
