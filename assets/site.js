@@ -15,16 +15,16 @@ D.addEventListener('keydown',function(e){if(e.key==='Escape'){var o=$('.has.open
 D.addEventListener('pointerdown',function(e){if(!e.target.closest('.has'))shut()});
 /* the photograph: real water movement, and day turning to night */
 var FS='precision highp float;varying vec2 v;uniform sampler2D A,B;uniform vec2 S,O,P;uniform float T,M,K;'+
-'void main(){vec2 u=O+S*v;float w=smoothstep(.632,.668,u.y),d=max(u.y-.628,0.);float z=1./(d+.035);'+
+'uniform vec4 W;void main(){vec2 u=O+S*v;float w=smoothstep(.632,.668,u.y),d=max(u.y-.628,0.);float z=1./(d+.035);'+
 'vec2 k=vec2(sin(z*5.2+u.x*26.+T*1.1)+.6*sin(z*9.1-u.x*41.-T*1.7),sin(z*7.3-T*1.500+u.x*13.)+.5*sin(z*14.+T*2.1+u.x*37.));'+
 'vec2 q=(u-P)*vec2(1.,1.366);float r=length(q);float g=exp(-r*16.)*K*w;k+=g*7.*vec2(sin(r*150.-T*7.))*normalize(q+1e-4);'+
 'u+=k*vec2(.0026,.0019)*w*(.35+d*3.2);'+
-'vec3 a=texture2D(A,u).rgb,b=texture2D(B,u).rgb;float l=dot(b,vec3(.3,.59,.11));float sat=max(b.r,max(b.g,b.b))-min(b.r,min(b.g,b.b));'+
+'vec3 a=texture2D(A,(u-W.xy)/W.zw).rgb,b=texture2D(B,(u-W.xy)/W.zw).rgb;float l=dot(b,vec3(.3,.59,.11));float sat=max(b.r,max(b.g,b.b))-min(b.r,min(b.g,b.b));'+
 'float sky=1.-smoothstep(.36,.58,u.y);b=mix(b,l*vec3(.42,.60,.98),(1.-smoothstep(.05,.3,sat))*(.35+.65*sky));'+
 'float e=smoothstep(0.,1.,clamp(M*1.5-u.y*.5,0.,1.));gl_FragColor=vec4(mix(a,b,e),1.);}';
 var BASE=D.currentScript.src.replace(/assets\/site\.js.*$/,'');function at0(u){return u.replace(/^\//,BASE)}
 /* no moving photo here (old device, blocked page): two stills that still go from day to night with the scroll */
-function plain(el,get){var d=$('img',el),n=new Image;n.src=pic(el,'night');n.alt='';n.style.opacity=0;d.src=pic(el,'day');d.after(n);
+function plain(el,get){if(el.dataset.wide)return function(){};var d=$('img',el),n=new Image;n.src=pic(el,'night');n.alt='';n.style.opacity=0;d.src=pic(el,'day');d.after(n);
   return function(){var ar=el.clientWidth/el.clientHeight,ia=1476/2016,s=get(ar),y=ar>ia?cl(s.y/(1-ia/ar))*100:43;n.style.opacity=s.m;d.style.objectPosition=n.style.objectPosition='36% '+y+'%'}}
 var SMALL=innerWidth<=700;function pic(el,k){return at0(el.dataset[SMALL?k+'m':k])}
 function idle(f){var g=function(){(window.requestIdleCallback||function(h){setTimeout(h,300)})(f,{timeout:2500})};if(D.readyState==='complete')g();else addEventListener('load',g)}
@@ -33,11 +33,11 @@ function photo(el,get){var c=D.createElement('canvas'),g;try{g=c.getContext('web
   var sh=function(t,s){var x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);return x},p=g.createProgram();
   g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}'));g.attachShader(p,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))return plain(el,get);
   g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(p,0,'a');var al=g.getAttribLocation(p,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);
-  var U={};['A','B','S','O','P','T','M','K'].forEach(function(n){U[n]=g.getUniformLocation(p,n)});g.uniform1i(U.A,0);g.uniform1i(U.B,1);
+  var U={};['A','B','S','O','P','T','M','K','W'].forEach(function(n){U[n]=g.getUniformLocation(p,n)});g.uniform1i(U.A,0);g.uniform1i(U.B,1);var wide=el.dataset.wide;if(wide)g.uniform4f(U.W,0,0.3371,1,0.3504);else g.uniform4f(U.W,0,0,1,1);
   var alt=null,n=0,vis=false,raf=0,px=[.5,.8],pk=0,tk=0,t0=performance.now();
   [pic(el,'day'),pic(el,'night')].forEach(function(src,i){var im=new Image;im.crossOrigin='anonymous';im.onload=function(){g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,false);g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T].forEach(function(w){g.texParameteri(g.TEXTURE_2D,w,g.CLAMP_TO_EDGE)});g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);if(++n===2){el.classList.add('on');kick()}};im.onerror=function(){if(!alt){alt=plain(el,get);alt()}};im.src=src});
   function size(){var r=Math.min(devicePixelRatio||1,SMALL?1.25:1.5);c.width=Math.max(1,el.clientWidth*r);c.height=Math.max(1,el.clientHeight*r);g.viewport(0,0,c.width,c.height)}
-  function draw(t){raf=0;if(n<2||!vis)return;var ar=c.width/c.height,ia=1476/2016,s=get(ar),sx,sy;if(ar>ia){sx=1;sy=ia/ar}else{sy=.84;sx=sy*ar/ia}
+  function draw(t){raf=0;if(n<2||!vis)return;var ar=c.width/c.height,ia=wide?.75:1476/2016,s=get(ar),sx,sy;if(ar>ia){sx=1;sy=ia/ar}else{sy=.84;sx=sy*ar/ia}
     var ox=ar>ia?0:Math.max(0,Math.min(1-sx,.33-sx/2)),oy=Math.max(0,Math.min(1-sy,s.y));
     pk+=(tk-pk)*.06;tk*=.97;g.uniform2f(U.S,sx,sy);g.uniform2f(U.O,ox,oy);g.uniform2f(U.P,ox+sx*px[0],oy+sy*px[1]);g.uniform1f(U.T,off()?0:(t-t0)/1000);g.uniform1f(U.M,s.m);g.uniform1f(U.K,off()?0:pk);g.drawArrays(g.TRIANGLE_STRIP,0,4);if(!off())kick()}
   function kick(){if(alt)return alt();if(!raf&&vis)raf=requestAnimationFrame(draw)}
@@ -49,7 +49,7 @@ function filmStep(){if(!film)return;var b=film.getBoundingClientRect(),len=b.hei
   $('.film .shade').style.opacity=1-.55*ss(.2,.5,pr);$('.film .shade2').style.opacity=ss(.3,.46,pr);
   $$('.film .b p').forEach(function(p,i){var s=.44+i*.155;p.classList.toggle('on',pr>=s);p.classList.toggle('now',pr>=s&&(i===2||pr<s+.155))})}
 if(film)idle(function(){var k1=photo($('.shot',film),function(ar){var m=ss(.12,.52,pr),y0=Math.max(.19,.615-.7321/ar),y=ar>.7321?y0+(.415-y0)*ss(.04,.56,pr):.0+.16*ss(.04,.56,pr);return {y:y,m:NIGHT?1-m:m}});if(k1)kicks.push(k1);scroll()});if(film&&NIGHT)film.classList.add('nt');
-$$('.close .shot').forEach(function(s){near(s,function(){var k=photo(s,function(ar){return {y:ar>.7321?Math.max(.205,.615-.7321/ar):0,m:1}});if(k){kicks.push(k);k()}})});
+$$('.city .shot').forEach(function(s){near(s,function(){var k=photo(s,function(ar){return {y:.6865-.75/ar,m:0}});if(k){kicks.push(k);k()}})});
 function scroll(){if(top.classList.contains('over'))top.classList.toggle('solid',film?film.getBoundingClientRect().bottom<90:scrollY>40);filmStep();kicks.forEach(function(k){k()});words()}
 /* words that light up as they are read */
 var W=$$('.wd').map(function(q){q.innerHTML=q.textContent.trim().split(/\s+/).map(function(w){var s=D.createElement('span');s.textContent=w;return s.outerHTML}).join(' ');return q});
@@ -103,8 +103,6 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches){var cu=D.createElemen
     var a=e.target.closest('a[data-k]');if(a!==pc){pc=a;var d=a&&PD[a.dataset.k];pk.classList.toggle('v',!!d);if(d){pk.innerHTML=d[0]+'<ul></ul>';d[1].forEach(function(t){var l=D.createElement('li');l.textContent=t;pk.lastChild.appendChild(l)});if(!pk.style.transform){qx=mx;qy=my}}}},{passive:true});
   addEventListener('scroll',function(){drop();pc=null;pk.classList.remove('v')},{passive:true});D.documentElement.addEventListener('pointerleave',function(){drop();pc=null;pk.classList.remove('v');cu.classList.remove('v');cancelAnimationFrame(run2);run2=0})}
 /* footer picture: the real photograph under the pointer */
-var art=$('.art');if(art){near(art,function(){art.classList.add('near')});var real=$('.real',art),fat=function(e){var b=art.getBoundingClientRect();real.style.setProperty('--x',e.clientX-b.left+'px');real.style.setProperty('--y',e.clientY-b.top+'px')},fop=function(e){if(!real.style.backgroundImage)real.style.backgroundImage='url("'+at0(real.dataset.real)+'")';fat(e);real.style.setProperty('--r',Math.min(230,innerWidth*.3)+'px')},fcl=function(){real.style.setProperty('--r','0px')};
-  art.addEventListener('pointerenter',fop);art.addEventListener('pointerdown',fop);art.addEventListener('pointermove',fat);art.addEventListener('pointerleave',fcl);art.addEventListener('pointercancel',fcl)}
 /* step through a job */
 $$('.jb').forEach(function(j){var L=$$('.js-st>li',j);function step(){var n=0;L.forEach(function(l,k){var on=l.getBoundingClientRect().top<innerHeight*.62;l.classList.toggle('on',on)})}addEventListener('scroll',step,{passive:true});step()});
 /* resources filter */
