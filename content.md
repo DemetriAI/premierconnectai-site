@@ -2599,6 +2599,28 @@ Book the free AI audit and describe a normal week. The method is the same: find 
 
 [Book a free AI audit](https://calendar.app.google/CBG9o7r99zyKZ2Dj9)
 
+### Before you pick your industry
+
+#### What if our industry is not on this list?
+
+You are still welcome. These seven are the ones we have written up, not the only ones we take. If your team reads, copies, checks or chases the same kind of record every week, the method carries over. Bring one real example to the audit and we will tell you plainly whether AI is the right tool for it.
+
+#### What work should a company hand to AI first?
+
+Pick a job that happens every day, follows steps you could write down, and is easy to check. Sorting inbound leads, matching invoices and answering repeat questions are common first picks. Leave pricing, legal judgment and hard conversations with your people.
+
+#### What changes from one industry to the next?
+
+Three things: the records, the rules and the words. A mineral buyer works from county deeds, a dealership from its DMS, and a fund from LP letters. Consent, fair housing and record-keeping rules differ too. What stays the same is that every answer shows its source and a person approves the steps you choose.
+
+#### Will it work with the software our industry uses?
+
+Often, but we check before we say yes. We look for a supported way in, such as an API or a scheduled export, and start read-only. If a system has no safe way in, we say so in the audit and look for another route.
+
+#### Do you work with larger companies that have several locations?
+
+Yes. We usually start with one team or one location, prove the job there on your own records, and then widen it. That keeps the first step small for you and gives the next location something real to look at.
+
 ### Tell us what slows your team down.
 
 We will show you which part AI can take, which part should stay with your people, and who AI names when your buyers ask.
@@ -2767,6 +2789,10 @@ See [AEO and GEO firms for oil and gas companies, compared](https://premierconne
 For firms that serve any industry, see [AI search visibility firms, compared](https://premierconnectai.com/compare/ai-search-visibility-firms/). We wrote that one too, and we are on it.
 
 Deciding whether to build AI agents yourself or hire a firm? See [hire an agency or build on StackAI for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/).
+
+### Guides for your land and owner relations teams
+
+Read [how to answer royalty owner calls](https://premierconnectai.com/guides/royalty-owner-calls/) and [what AI can do on deeds and run sheets](https://premierconnectai.com/guides/deeds-and-title-run-sheets/).
 
 ### Questions
 
@@ -2985,7 +3011,7 @@ The landman calls her. Your team decides what the interest is worth and makes th
 
 ### More for mineral buyers
 
-Read [AI agents for mineral rights companies](https://premierconnectai.com/ai-agents/mineral-rights/), or [what the lead desk does and never does](https://premierconnectai.com/work/mineral-lead-desk/).
+Read [AI agents for mineral rights companies](https://premierconnectai.com/ai-agents/mineral-rights/), or [what the lead desk does and never does](https://premierconnectai.com/work/mineral-lead-desk/). For title work, see [what AI can and cannot do on deeds and run sheets](https://premierconnectai.com/guides/deeds-and-title-run-sheets/).
 
 ### Questions
 
