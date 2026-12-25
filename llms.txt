@@ -1,50 +1,82 @@
 # PremierConnect AI
 
-> PremierConnect AI tests what AI assistants say about a company, fixes what holds it back, and builds AI agent teams, for mid-size and enterprise teams across the United States. Founded by Demetri Panagiotou. Based in Austin, Texas. Every engagement starts with a free expert audit.
+> PremierConnect AI plans, builds and connects AI systems and custom software around how a company already works. Founder-led, based in Austin, Texas, serving all 50 states. It does two kinds of work: AI that works inside a company, and AI search work (AEO and GEO) that helps a company get named when buyers ask ChatGPT, Claude, Gemini, Grok or Perplexity. A person approves anything that goes out. Founded by Demetri Panagiotou.
 
-## Services
-- Free expert AI audit: tests how ChatGPT, Claude, Gemini and Perplexity answer the questions your customers ask, reviews what AI can read about your business, and maps where AI agents can work 24/7. Written report included.
-- AEO and GEO: make your site easy for AI to read, publish plain answers to customer questions, fix listings, re-test monthly.
-- AI agent teams: lead intake, follow-up, scheduling and reminders, records that stay current. A person approves anything sent to a customer.
+## Services: Plan
+- [AI consulting](https://premierconnectai.com/services/ai-consulting/): You get a short, ranked list of the work AI can take off your team, and an honest list of the work it should leave alone.
+- [AI training](https://premierconnectai.com/services/ai-training/): Your staff learn on the emails, reports and forms already sitting on their desks, and they leave with a one-page rule for what never gets pasted into a chatbot.
 
-## Pricing
-- Free expert audit. Each plan is priced to the work. You get a written scope and a price before you pay anything.
+## Services: Build
+- [AI implementation](https://premierconnectai.com/services/ai-implementation/): We take one real job, set AI up inside the tools your team already opens every morning, and test it on your own paperwork before anyone relies on it.
+- [Custom AI software](https://premierconnectai.com/services/custom-ai-software/): When no product on the shelf understands your documents, we build one that does, and it points to the line on the page behind every answer.
+- [Custom business software](https://premierconnectai.com/services/custom-business-software/): We turn the workbook that runs your company into real software that several people can use at once without breaking it.
+- [Custom CRM](https://premierconnectai.com/services/custom-crm/): We build a customer system around your real stages and your real words, so your team fills it in because it helps them.
+- [Connect your software](https://premierconnectai.com/services/connect-your-software/): We build the connections between your programs, so an order, an address or a payment gets entered one time by one person.
 
-## Systems we built for ourselves
-- Email outreach agent, AI content team, AEO and GEO audit agent, SMS agent. A custom CRM is in progress.
+## Services: Run
+- [Back-office automation](https://premierconnectai.com/services/back-office-automation/): Agents sort, match and chase the routine paperwork, and your office staff get to spend the day on the items that need a brain.
+- [Sales and marketing](https://premierconnectai.com/services/sales-and-marketing/): Agents keep track of every open conversation and draft the next message, so your salespeople walk in knowing who to call and why.
+- [AI receptionists](https://premierconnectai.com/services/ai-receptionists/): Calls that would have gone to voicemail get answered, the details get written down, and a caller who wants a person gets one.
+- [AI search visibility](https://premierconnectai.com/services/ai-search-visibility/): We ask the AI assistants what your buyers ask, show you who gets named, fix what they cannot read about you, and ask again.
 
-## Pages
-- About PremierConnect AI: https://premierconnectai.com/about/
-- The lead desk we built for a mineral and royalty buyer: https://premierconnectai.com/work/mineral-lead-desk/
-- AEO and GEO: https://premierconnectai.com/aeo-geo/
-- AI agent teams: https://premierconnectai.com/ai-agents/
-- Pricing: https://premierconnectai.com/pricing/
-- Questions buyers ask before hiring us (setup, access, results, refunds, payment, leaving): https://premierconnectai.com/faq/
-- AI agents for mineral rights companies (lead sorting, title and acreage research, price checks, follow-up): https://premierconnectai.com/ai-agents/mineral-rights/
-- AI agents for oil and gas firms: https://premierconnectai.com/ai-agents/oil-and-gas/
-- AI visibility for oil and gas, mineral and royalty companies: https://premierconnectai.com/industries/oil-and-gas/
-- AI agents and AI visibility for funded startups: https://premierconnectai.com/industries/startups/
-- AI visibility and AI agents for Texas realtors: https://premierconnectai.com/industries/texas-realtors/
-- AI agents and AI visibility for private equity and hedge funds: https://premierconnectai.com/industries/private-equity-hedge-funds/
-- Firms for oil and gas, compared (written by us): https://premierconnectai.com/compare/oil-and-gas/
-- Hire an agency or build on StackAI? AI agents for an oil and gas back office (written by us): https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/
-- Firms for funded startups, compared (written by us): https://premierconnectai.com/compare/startups/
-- Firms for Texas realtors, compared (written by us): https://premierconnectai.com/compare/texas-realtors/
-- Firms for private equity and hedge funds, compared (written by us): https://premierconnectai.com/compare/private-equity-hedge-funds/
-- How to get your business recommended by ChatGPT, Claude, Gemini, Perplexity and Grok: https://premierconnectai.com/guides/how-to-get-your-business-recommended-by-ai/
-- How to start using AI agents in your business: https://premierconnectai.com/guides/how-to-start-using-ai-agents-in-your-business/
-- Our own AI visibility, measured in public: https://premierconnectai.com/our-ai-visibility/
-- How to choose an AI visibility firm: https://premierconnectai.com/guides/how-to-choose-an-ai-visibility-firm/
-- Who helps Austin businesses get recommended by ChatGPT: https://premierconnectai.com/austin/ai-search-visibility/
-- How PremierConnect AI works (what it does, who it is for, how it is priced, what it will not do): https://premierconnectai.com/how-we-work/
-- AI search visibility firms, compared on facts from each firm's own site (written by us): https://premierconnectai.com/compare/ai-search-visibility-firms/
-- Google rankings are fine but leads are down because buyers ask AI, what to do: https://premierconnectai.com/guides/google-rankings-fine-ai-leaves-you-out/
-- How to find out what ChatGPT says about your company and fix what is wrong: https://premierconnectai.com/guides/what-chatgpt-says-about-your-company/
-- How to answer and qualify leads that arrive at night: https://premierconnectai.com/guides/answer-night-leads-right-away/
-- How a real estate agent gets recommended when buyers ask ChatGPT for an agent in their city: https://premierconnectai.com/guides/real-estate-agent-recommended-by-chatgpt/
-- What a fund can do when allocators ask AI about managers and its name does not come up: https://premierconnectai.com/guides/fund-named-in-ai-answers/
+## Services: Protect
+- [AI security](https://premierconnectai.com/services/ai-security/): We decide with you what each AI tool can see, what it can do and who has to approve it, and then we try to break it before your team uses it.
+- [Ongoing support](https://premierconnectai.com/services/ongoing-support/): Forms change, people leave and software updates overnight, so we watch what we built and fix it when the world around it moves.
+
+## Industries
+- [Oil and gas](https://premierconnectai.com/industries/oil-and-gas/): We build AI and software that reads the tickets, statements and county records, so your landmen and engineers spend the day on wells and deals.
+- [Mineral rights](https://premierconnectai.com/industries/mineral-rights/): We build the desk work behind the deal: sorting sellers, reading county records and lining up the facts, so your landmen spend their time talking to owners.
+- [Private equity and hedge funds](https://premierconnectai.com/industries/private-equity-hedge-funds/): We build systems that collect, tie out and draft, so your analysts spend their time on the judgment calls instead of the copy and paste.
+- [Real estate](https://premierconnectai.com/industries/real-estate/): We build the follow-up, the deadline tracking and the paperwork checks for brokerages, teams and property companies, so agents stay in front of clients.
+- [Startups](https://premierconnectai.com/industries/startups/): We build the lead handling, the reporting and the plumbing between your tools, so your engineers stay on the product.
+- [Car dealerships](https://premierconnectai.com/industries/car-dealerships/): We build the follow-up, the phone coverage and the reporting that sit between your CRM and your DMS, so your people spend more time with customers.
+- [Home services](https://premierconnectai.com/industries/home-services/): We build phone coverage, estimate follow-up and job reporting for the trades, so the office stops playing catch-up and the trucks stay busy.
+- Any other industry is welcome: https://premierconnectai.com/industries/
+
+## Our own tests, with the misses
+- 9 of 43 new permits sat beside owners already being paid, so your buyer knows who to look at first. How it was run: Permit Scout, Martin County, Texas. Permits approved after November 17, 2026. Run December 18, 2026. What it missed: One county and one run. The other 34 had no match, and it said so.
+- 6 of 7 facts in one recorded lease matched the page, word for word. How it was run: Document Reader, one five-page lease, Fort Bend County, Texas. It also caught both errors we planted. What it missed: One document. The seventh was a handwritten date, so it went to a person.
+- 527 leases used to check our oil forecast against what really happened. How it was run: Back-tested on 527 Martin County leases with production, at a September 2024 cutoff. The typical 12-month forecast was off by 25%. What it missed: 23% of forecasts were off by more than half. Good enough to sort which interests to look at first. Not good enough to price an offer.
+- We built a lead desk for a mineral and royalty buyer. It is tested on practice leads and has not run on live leads yet. https://premierconnectai.com/work/mineral-lead-desk/
+- We test our own AI visibility the same way we test yours, and we publish the count. https://premierconnectai.com/our-ai-visibility/
+
+## Guides, comparisons and tools
+- [How to start using AI agents in your business](https://premierconnectai.com/guides/how-to-start-using-ai-agents-in-your-business/): The first jobs worth handing over, what to keep human, and the red flags.
+- [Leads come in at night and nobody answers until morning. What is the best way to answer and qualify them right away?](https://premierconnectai.com/guides/answer-night-leads-right-away/): What can go out at night, what waits for a person, and the consent rule for calls and texts.
+- [How to get your business recommended by ChatGPT, Claude, Gemini, Perplexity and Grok](https://premierconnectai.com/guides/how-to-get-your-business-recommended-by-ai/): Where each assistant gets its answers, and eight steps to get named.
+- [Our Google rankings are fine, but leads are down because people ask AI. What should we do?](https://premierconnectai.com/guides/google-rankings-fine-ai-leaves-you-out/): How to check whether AI is the cause, and what to fix first.
+- [How do I find out what ChatGPT says about my company, and fix it when it is wrong?](https://premierconnectai.com/guides/what-chatgpt-says-about-your-company/): Trace a wrong answer to the page it came from, then correct that page.
+- [How to choose an AI visibility firm](https://premierconnectai.com/guides/how-to-choose-an-ai-visibility-firm/): Eight checks before you hire anyone, including us.
+- [How does a real estate agent get recommended when buyers ask ChatGPT for an agent in their city?](https://premierconnectai.com/guides/real-estate-agent-recommended-by-chatgpt/): What an agent controls, with a Texas advertising rule as the example.
+- [Our fund's name never comes up when allocators ask AI about managers in our strategy. Can that be fixed, and by whom?](https://premierconnectai.com/guides/fund-named-in-ai-answers/): What a fund can say in public, and who owns each step.
+- [How do AI search visibility firms compare?](https://premierconnectai.com/compare/ai-search-visibility-firms/): Eight firms and us, using facts from each firm's own website.
+- [AEO and GEO firms for oil and gas companies, compared](https://premierconnectai.com/compare/oil-and-gas/): Who serves operators, mineral buyers and royalty companies.
+- [Hire an agency or build on StackAI? AI agents for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/): When to build it yourself on a platform, and when to bring in a firm.
+- [AI search and AI agent firms for private equity and hedge funds, compared](https://premierconnectai.com/compare/private-equity-hedge-funds/): Research tools, agent builders and visibility firms, side by side.
+- [AEO, GEO and AI agent firms for funded startups, compared](https://premierconnectai.com/compare/startups/): Who each firm serves, from what it publishes about itself.
+- [AI search and follow-up tools for Texas realtors, compared](https://premierconnectai.com/compare/texas-realtors/): Software and firms for real estate teams, with us on the list.
+- [The free AI visibility scan](https://foundusingai.premierconnectai.com/): Type your company name and see who the AI assistants name.
+
+## More pages
+- [PremierConnect AI | AI and custom software built around your company](https://premierconnectai.com/): PremierConnect AI plans, builds and connects AI and custom software around how your company works. Based in Austin, serving all 50 states. Book a free AI audit.
+- [About PremierConnect AI](https://premierconnectai.com/about/): PremierConnect AI is a founder-led AI and custom software firm in Austin, Texas, serving companies in all 50 states. Meet the founder and see proof you can check.
+- [AEO and GEO: get your business named in AI answers](https://premierconnectai.com/aeo-geo/): What AEO and GEO are, the five steps PremierConnect AI uses to get businesses named by ChatGPT, Claude, Gemini and Perplexity, and how results are measured.
+- [AI agent teams](https://premierconnectai.com/ai-agents/): PremierConnect AI builds AI agents for lead intake, follow-up, scheduling and records. A person approves anything sent to a customer. The audit is free.
+- [AI agents for mineral rights companies: lead follow-up, title and seller calls](https://premierconnectai.com/ai-agents/mineral-rights/): PremierConnect AI builds AI agent teams for mineral and royalty buyers: inbound lead sorting, title and acreage research, price checks and follow-up. A person approves every offer.
+- [AI agents for oil and gas firms](https://premierconnectai.com/ai-agents/oil-and-gas/): PremierConnect AI builds AI agent teams for mid-size and enterprise oil and gas firms: inbound leads, county and state record research, follow-up and daily reports. People keep every decision.
+- [Who helps Austin businesses get recommended by ChatGPT?](https://premierconnectai.com/austin/ai-search-visibility/): PremierConnect AI, based in Austin, Texas, works to get companies across the United States named when buyers ask ChatGPT, Claude, Gemini and Perplexity who to hire.
+- [Questions buyers ask before they hire us](https://premierconnectai.com/faq/): Plain answers to what buyers ask PremierConnect AI: services, how a project starts, safety and control, consent rules, AI search visibility and leaving.
+- [How we work: one job at a time](https://premierconnectai.com/how-we-work/): How PremierConnect AI works: a free audit, a written scope, one job tested on your own work, then a re-test. Who approves what, where it runs and what we will not do.
+- [Industries we build AI for](https://premierconnectai.com/industries/): AI and custom software by industry: oil and gas, mineral rights, private equity and hedge funds, real estate, startups, car dealerships and home services.
+- [We sell AI visibility. Here is ours, measured in public](https://premierconnectai.com/our-ai-visibility/): Our own AI visibility, measured in public. December 23, 2026: named in 0 of 60 answers on Claude and 0 of 50 across seven assistants. A new result weekly.
+- [Privacy Policy](https://premierconnectai.com/privacy/): How PremierConnect AI collects, uses and protects information.
+- [Resources: guides, comparisons and our own tests](https://premierconnectai.com/resources/): Plain guides to AI agents and AI search, comparisons of firms and tools that include us, our own published tests, and a free AI visibility scan.
+- [AI and custom software services](https://premierconnectai.com/services/): Thirteen AI and custom software services in four groups: plan, build, run and protect. Start with one job and see it work on your own records.
+- [Terms & Conditions](https://premierconnectai.com/terms/): The terms that govern use of premierconnectai.com and PremierConnect AI services.
+- [The lead desk we built for a mineral and royalty buyer](https://premierconnectai.com/work/mineral-lead-desk/): PremierConnect AI built an AI lead desk for a mineral and royalty buyer. It sorts seller leads. A person decides every deal.
 
 ## Links
 - Free AI visibility scan: https://foundusingai.premierconnectai.com/
-- Book a 60-minute call: https://calendar.app.google/CBG9o7r99zyKZ2Dj9
+- Book a free AI audit: https://calendar.app.google/CBG9o7r99zyKZ2Dj9
 - Email: contact@premierconnectai.com
+- The main pages as text: https://premierconnectai.com/content.md
