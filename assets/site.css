@@ -243,3 +243,7 @@ body:has(.film){background:#1c2c47}body:has(.film) main{background:#fff}
 @media(max-width:900px){.js .win .ly{padding-bottom:74px}.js .win .ln i{top:auto;bottom:16px;margin-block:0}}
 @media(max-height:500px) and (orientation:landscape){.film .a{padding-top:74px;padding-bottom:16px}.film h1{font-size:clamp(24px,8.6vh,36px)}.film h1 span{display:inline}.film .a .r{flex:none;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:20px;margin-top:8px}.film .a .lead{margin:0;font-size:15px}.film .btns .btn{width:auto;white-space:nowrap}
 .film .shade{background:linear-gradient(180deg,rgba(9,20,38,.86) 0,rgba(9,20,38,.74) 46%,rgba(9,20,38,0) 78%)}.film .b p{font-size:24px}.js .film .b{padding-bottom:22px}}
+
+/* touch screens: motion without scrolling. The portrait moves 5% closer inside its own frame; what is pressed answers at once */
+@media(pointer:coarse){@keyframes closer{from{transform:scale(1);clip-path:inset(0 round 10px)}to{transform:scale(1.05);clip-path:inset(2.4% round 10px)}}.me2 img{animation:closer 9s ease-in-out infinite alternate}
+.btn{transition:transform .16s cubic-bezier(.23,1,.32,1)}.btn:active{transform:scale(.96)}.big a,.rows a,.tabs button,.acc button{transition:transform .16s cubic-bezier(.23,1,.32,1)}.big a:active,.rows a:active,.tabs button:active,.acc button:active{transform:scale(.985)}}

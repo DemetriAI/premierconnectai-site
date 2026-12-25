@@ -18,7 +18,7 @@ var FS='precision highp float;varying vec2 v;uniform sampler2D A,B;uniform vec2 
 'uniform vec4 W;uniform float F;void main(){vec2 u=O+S*v;float w=smoothstep(.632,.668,u.y),d=max(u.y-.628,0.);float z=1./(d+.035);'+
 'vec2 k=vec2(sin(z*5.2+u.x*26.+T*1.1)+.6*sin(z*9.1-u.x*41.-T*1.7),sin(z*7.3-T*1.500+u.x*13.)+.5*sin(z*14.+T*2.1+u.x*37.));'+
 'vec2 q=(u-P)*vec2(1.,1.366);float r=length(q);float g=exp(-r*16.)*K*w;k+=g*7.*vec2(sin(r*150.-T*7.))*normalize(q+1e-4);'+
-'u+=k*vec2(.0026,.0019)*w*(.35+d*3.2);'+
+'u+=k*vec2(.0026,.0019)*w*(.35+d*3.2)*(1.+F*max(0.,2.2-4.6*d));'+
 'vec3 a=texture2D(A,(u-W.xy)/W.zw).rgb,b=texture2D(B,(u-W.xy)/W.zw).rgb;float up=1.-smoothstep(0.,.16,u.y);a=mix(a,texture2D(A,vec2(.5,.012)).rgb,up*F);b=mix(b,texture2D(B,vec2(.5,.012)).rgb,up*F);float dn=smoothstep(.84,1.,u.y)*F;a=mix(a,texture2D(A,vec2(.5,.985)).rgb,dn);b=mix(b,texture2D(B,vec2(.5,.985)).rgb,dn);float l=dot(b,vec3(.3,.59,.11));float sat=max(b.r,max(b.g,b.b))-min(b.r,min(b.g,b.b));'+
 'float sky=1.-smoothstep(.36,.58,u.y);b=mix(b,l*vec3(.42,.60,.98),(1.-smoothstep(.05,.3,sat))*(.35+.65*sky));'+
 'float e=smoothstep(0.,1.,clamp(M*1.5-u.y*.5,0.,1.));gl_FragColor=vec4(mix(a,b,e),1.);}';
@@ -31,13 +31,14 @@ function idle(f){var g=function(){(window.requestIdleCallback||function(h){setTi
 /* tall screens: the whole photo, edge to edge, standing on the bottom; pushed down only if the words would touch the towers */
 function whole(el,sy,go){var l=$('.film .a .lead'),h=el.clientHeight,t=0;if(l&&el.closest('.film'))t=l._b||(l._b=l.getBoundingClientRect().bottom-el.getBoundingClientRect().top+22);var o=Math.min(1-sy,.395-sy*t/h),b;if(go&&t){b=el._t||(el._t=$('.film .b p').offsetTop+$('.film .b').offsetTop-18);o+=(Math.max(o,.63-sy*b/h)-o)*ss(.14,.48,pr)}return o}
 function stand(el){var r=el.clientWidth/el.clientHeight,ia=1476/2016,sy=ia/r;if(!el.closest('.film'))return;$$('img',el).forEach(function(x){x.style.transform=r>ia?'':'translateY('+((1-sy-whole(el,sy))/sy*el.clientHeight)+'px)'})}
+var TOUCH=matchMedia('(pointer:coarse)').matches;
 function near(el,f){new IntersectionObserver(function(x,o){if(x.some(function(e){return e.isIntersecting})){o.disconnect();f()}},{rootMargin:'900px 0px'}).observe(el)}
 function photo(el,get){var c=D.createElement('canvas'),g;try{g=c.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'})}catch(e){}if(!g)return plain(el,get);
   var sh=function(t,s){var x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);return x},p=g.createProgram();
   g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}'));g.attachShader(p,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))return plain(el,get);
   g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(p,0,'a');var al=g.getAttribLocation(p,'a');g.enableVertexAttribArray(al);g.vertexAttribPointer(al,2,g.FLOAT,false,0,0);
   var U={};['A','B','S','O','P','T','M','K','W','F'].forEach(function(n){U[n]=g.getUniformLocation(p,n)});g.uniform1i(U.A,0);g.uniform1i(U.B,1);var wide=el.dataset.wide&&!SMALL;if(wide)g.uniform4f(U.W,0,0.3371,1,0.3504);else g.uniform4f(U.W,0,0,1,1);
-  var alt=null,n=0,vis=false,raf=0,px=[.5,.8],pk=0,tk=0,t0=performance.now();
+  var alt=null,n=0,vis=false,raf=0,px=[.5,.8],pk=0,tk=0,lt=0,t0=performance.now();
   [pic(el,'day'),pic(el,'night')].forEach(function(src,i){var put=function(im){g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,false);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,im);[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T].forEach(function(w){g.texParameteri(g.TEXTURE_2D,w,g.CLAMP_TO_EDGE)});g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);if(++n===2){el.classList.add('on');kick()}};
     /* unpack the photo off the main thread; the plain way is the backup */
     var old=function(){var im=new Image;im.crossOrigin='anonymous';im.onload=function(){put(im)};im.onerror=function(){if(!alt){alt=plain(el,get);alt()}};im.src=src};
@@ -45,9 +46,11 @@ function photo(el,get){var c=D.createElement('canvas'),g;try{g=c.getContext('web
     fetch(src).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(x){return createImageBitmap(x)}).then(function(x){requestAnimationFrame(function(){put(x);x.close()})},old)});
   function size(){var r=Math.min(devicePixelRatio||1,SMALL?2.5:matchMedia('(pointer:coarse)').matches?2:1.5);c.width=Math.max(1,el.clientWidth*r);c.height=Math.max(1,el.clientHeight*r);g.viewport(0,0,c.width,c.height)}
   function draw(t){raf=0;if(n<2||!vis)return;var ar=c.width/c.height,ia=wide?.75:1476/2016,s=get(ar),sx,sy;sx=1;sy=ia/ar;var ox=0,oy=ar>ia?Math.max(0,Math.min(1-sy,s.y)):whole(el,sy,1);g.uniform1f(U.F,ar>ia?0:1);
+    if(TOUCH&&!off()){var z=1-.08*(.5-.5*Math.cos((t-t0)/10000*Math.PI));ox=.42*(1-z);oy=.56-(.56-oy)*z;sx=z;sy*=z;if(t-lt>3200&&pk<.12){lt=t;var uy=.68+.16*Math.random();px=[.15+.7*Math.random(),(uy-oy)/sy];tk=2.2}}
     pk+=(tk-pk)*.06;tk*=.97;g.uniform2f(U.S,sx,sy);g.uniform2f(U.O,ox,oy);g.uniform2f(U.P,ox+sx*px[0],oy+sy*px[1]);g.uniform1f(U.T,off()?0:(t-t0)/1000);g.uniform1f(U.M,s.m);g.uniform1f(U.K,off()?0:pk);g.drawArrays(g.TRIANGLE_STRIP,0,4);if(!off())kick()}
   function kick(){if(alt)return alt();if(!raf&&vis)raf=requestAnimationFrame(draw)}
   el.parentNode.addEventListener('pointermove',function(e){var b=el.getBoundingClientRect();px=[(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height];tk=1;kick()},{passive:true});
+  if(TOUCH)['touchstart','touchmove'].forEach(function(k){el.parentNode.addEventListener(k,function(e){var q=e.touches[0],b=el.getBoundingClientRect();px=[(q.clientX-b.left)/b.width,(q.clientY-b.top)/b.height];tk=3;lt=performance.now();kick()},{passive:true})});
   el.appendChild(c);size();addEventListener('resize',function(){size();kick()});new IntersectionObserver(function(x){vis=x[0].isIntersecting;kick()}).observe(el);return kick}
 var film=$('.film'),kicks=[],pr=0;
 function filmStep(){if(!film)return;var b=film.getBoundingClientRect(),len=b.height-innerHeight;pr=cl(-b.top/len);
@@ -94,6 +97,9 @@ wins.forEach(function(w){var rg=$('.rg',w),p=100,to=100,on=0,used=0,put=function
   rg.addEventListener('input',function(){used=1;cancelAnimationFrame(on);on=0;p=to=+rg.value;put()})});
 tb.forEach(function(b,i){b.addEventListener('click',function(){tb.forEach(function(x,n){x.setAttribute('aria-pressed',n===i);wins[n].classList.toggle('on',n===i)});wins[i]._sweep()})});
 if(wins[0])seen([wins[0]],function(){wins[0]._sweep()});
+if(TOUCH&&wins[0]){var wv=false,wt=false;var box=wins[0].parentNode;box.addEventListener('pointerdown',function(){wt=true});new IntersectionObserver(function(x){x.forEach(function(e){wv=e.isIntersecting})},{threshold:.4}).observe(wins[0]);
+  setInterval(function(){if(wv&&!wt)wins[0]._sweep()},8000)}
+D.addEventListener('touchstart',function(){},{passive:true});
 /* the running line: it moves by itself, faster when you scroll, and slows under the cursor */
 var MQ=$$('.mq').map(function(m){return {m:m,t:m.firstChild,x:0,s:+m.dataset.s,k:1,w:0}}),ly=scrollY,vy=0;
 if(MQ.length){MQ.forEach(function(q){q.m.addEventListener('pointerenter',function(){q.slow=1});q.m.addEventListener('pointerleave',function(){q.slow=0});q.m.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;q.m.classList.add('pick');$$('button',q.m).forEach(function(x){x.classList.toggle('on',x.dataset.ai===b.dataset.ai)});if(askNow){askNow(b.dataset.ai);ask.scrollIntoView({block:'center',behavior:'smooth'})}})});
