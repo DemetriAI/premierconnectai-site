@@ -230,5 +230,16 @@ html:not(.js) .ly.was,html:not(.js) .ln{display:none}
 .close,.ft{background:#050c1a}.close .wrap,.js .close .wrap{padding-top:clamp(72px,9vw,130px);padding-bottom:clamp(20px,3vw,44px)}
 .ft{color:#fff;margin:0}.ft h2,.ft .ph{color:#9fb0c8}.ft li a,.ft a{color:#e6edf7}.ft .base{border-top-color:rgba(255,255,255,.2);color:#d5deeb}.ft .base p{max-width:none}
 .city{position:relative;overflow:hidden;aspect-ratio:1752/760;margin-top:clamp(8px,2vw,28px)}.city .shot{-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}.city .shot img{object-position:50% 100%}
-@media(max-width:900px){.city{aspect-ratio:auto;height:92vw;max-height:520px}.city .shot{width:176%;left:-10%}}
+@media(max-width:700px){.city{aspect-ratio:auto;height:78vw}.city .shot img{object-position:50% 56%}}
 .me2{grid-template-columns:minmax(0,440px) minmax(0,640px);justify-content:center;gap:clamp(36px,6vw,88px)}@media(max-width:900px){.me2{grid-template-columns:minmax(0,440px)}.me2 img{display:block}}
+
+/* phones, from Demetri's iPhone recording 2026-12-25: the whole photo, the button in view, no strip under the toolbar */
+body:has(.film){background:#1c2c47}body:has(.film) main{background:#fff}
+@media(max-aspect-ratio:73/100){
+.js .film .stage{min-height:0;height:100vh;height:100lvh}.film .a{height:100vh;height:100svh;box-sizing:border-box;padding-bottom:max(28px,env(safe-area-inset-bottom))}
+.js .film .b{bottom:calc(100lvh - 100svh)}
+.film .shot{background:#43638f}.film .shot img{top:auto;bottom:0;height:auto;aspect-ratio:1476/2016;object-fit:fill;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}}
+.win{container-type:inline-size}.ln i{transform:translateX(calc(max(0px,32px - var(--p)*1cqi) + min(0px,100cqi - 32px - var(--p)*1cqi)))}
+@media(max-width:900px){.js .win .ly{padding-bottom:74px}.js .win .ln i{top:auto;bottom:16px;margin-block:0}}
+@media(max-height:500px) and (orientation:landscape){.film .a{padding-top:74px;padding-bottom:16px}.film h1{font-size:clamp(24px,8.6vh,36px)}.film h1 span{display:inline}.film .a .r{flex:none;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:20px;margin-top:8px}.film .a .lead{margin:0;font-size:15px}.film .btns .btn{width:auto;white-space:nowrap}
+.film .shade{background:linear-gradient(180deg,rgba(9,20,38,.86) 0,rgba(9,20,38,.74) 46%,rgba(9,20,38,0) 78%)}.film .b p{font-size:24px}.js .film .b{padding-bottom:22px}}
