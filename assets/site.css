@@ -186,7 +186,7 @@ a:hover>b>.ic path,.acc button:hover .ic path{animation:drw .9s var(--e) both}a:
 .js [data-r] .ic path{stroke-dashoffset:1.02;transition:stroke-dashoffset 1.200s var(--e) calc(var(--d,0)*.09s + .25s)}.js [data-r].in .ic path{stroke-dashoffset:0}
 /* the running line */
 .run{background:var(--navy);color:#fff;padding-block:clamp(44px,5vw,84px);overflow:hidden}.mq{overflow:hidden}.mq>div{display:flex;width:max-content;will-change:transform}.mq ul{display:flex;flex:none}.mq li{display:flex;align-items:center;font-size:clamp(46px,7.2vw,118px);font-weight:500;letter-spacing:-.045em;line-height:1.16;white-space:nowrap}
-.mq li::after{content:"";width:.2em;height:.42em;border:.055em solid var(--o);border-radius:.14em;margin:0 .42em;transform:rotate(42deg)}
+.mq li::after{content:"";width:.62em;height:.62em;background:url(mark.webp) center/contain no-repeat;margin:0 .4em}
 .mq button{background:none;border:0;padding:0;font:inherit;letter-spacing:inherit;line-height:inherit;color:inherit;cursor:pointer;transition:opacity .3s,color .3s}.mq.pick button{opacity:.32}.mq.pick button.on,.mq button:hover{opacity:1!important}
 .two2{margin-top:10px}.two2 li{font-size:clamp(22px,2.6vw,42px);font-weight:400;letter-spacing:-.02em;color:#8fa0b8;line-height:1.5}
 /* the cursor */
@@ -223,3 +223,5 @@ html:not(.js) .ly.was,html:not(.js) .ln{display:none}
 @media(min-width:901px){.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:48px;align-items:center;align-content:start}.close .wrap>*{grid-column:1}.close .lead{max-width:none}.close .btns{grid-column:2;grid-row:1/span 2;margin:0}}
 @media(min-width:901px) and (min-aspect-ratio:17/10){.film .cue{display:none}.close .lead{margin-top:10px;font-size:min(1.45vw,3vh,22px)}.close h2{margin:0}}
 @media(min-width:901px) and (min-aspect-ratio:17/10){.close{min-height:calc(100vh - 82px)}.close .wrap{padding-top:5.2vh}}.nav a,.nav button{white-space:nowrap}@media(min-width:901px) and (max-width:1120px){.nav{gap:16px;font-size:16px}.top .logo img{height:22px}}
+
+.ic.mk{display:inline-block;background:url(mark.webp) center/82% no-repeat}
