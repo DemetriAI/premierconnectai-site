@@ -15,7 +15,7 @@
 
 ## Pages
 - About PremierConnect AI: https://premierconnectai.com/about/
-- The lead desk we run for a mineral and royalty buyer: https://premierconnectai.com/work/mineral-lead-desk/
+- The lead desk we built for a mineral and royalty buyer: https://premierconnectai.com/work/mineral-lead-desk/
 - AEO and GEO: https://premierconnectai.com/aeo-geo/
 - AI agent teams: https://premierconnectai.com/ai-agents/
 - Pricing: https://premierconnectai.com/pricing/
