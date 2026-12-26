@@ -153,4 +153,4 @@ scroll();})();
 if(!burger||!src||!('IntersectionObserver' in window))return;
 const all=[...document.querySelectorAll('a.btn')].filter(a=>a.href===src.href&&!a.closest('.top'));
 const bar=src.cloneNode(true),seen=new Set;bar.className='btn sm barbook';bar.textContent='Free audit';burger.before(bar);
-const io=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));bar.hidden=seen.size>0});all.forEach(a=>io.observe(a));})();
+const io=new IntersectionObserver(es=>{es.forEach(x=>x.intersectionRatio>=.75?seen.add(x.target):seen.delete(x.target));bar.hidden=seen.size>0},{threshold:.75});all.forEach(a=>io.observe(a));})();
