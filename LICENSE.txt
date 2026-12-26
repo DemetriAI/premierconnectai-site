@@ -1,0 +1,7 @@
+Copyright (c) 2026 PremierConnect AI. All rights reserved.
+
+This repository is public only so the website can be hosted. No license is given to copy, change, publish or reuse
+its code, text, images, design or logo. Terms: https://premierconnectai.com/terms/
+
+Fonts in assets/fonts are under the SIL Open Font License 1.1.
+Contact: contact@premierconnectai.com
