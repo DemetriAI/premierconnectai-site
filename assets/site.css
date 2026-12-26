@@ -247,3 +247,5 @@ body:has(.film){background:#1c2c47}body:has(.film) main{background:#fff}
 /* touch screens: motion without scrolling. The portrait moves 5% closer inside its own frame; what is pressed answers at once */
 @media(pointer:coarse){@keyframes closer{from{transform:scale(1);clip-path:inset(0 round 10px)}to{transform:scale(1.05);clip-path:inset(2.4% round 10px)}}.me2 img{animation:closer 9s ease-in-out infinite alternate}
 .btn{transition:transform .16s cubic-bezier(.23,1,.32,1)}.btn:active{transform:scale(.96)}.big a,.rows a,.tabs button,.acc button{transition:transform .16s cubic-bezier(.23,1,.32,1)}.big a:active,.rows a:active,.tabs button:active,.acc button:active{transform:scale(.985)}}
+.barbook{display:none}
+@media(max-width:900px) and (min-width:360px){.top .barbook:not([hidden]){display:inline-flex;margin-left:auto;min-height:40px;padding:0 14px;font-size:15px}.top .bar{gap:12px}.top .logo img{height:20px}.top.open .bar .barbook{display:none}.top.over:not(.solid):not(.open) .barbook{background:#fff;color:var(--ink);border-color:#fff}}
