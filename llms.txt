@@ -51,6 +51,7 @@
 - [Our fund's name never comes up when allocators ask AI about managers in our strategy. Can that be fixed, and by whom?](https://premierconnectai.com/guides/fund-named-in-ai-answers/): What a fund can say in public, and who owns each step.
 - [Royalty owners keep calling to ask where their check is. What can answer them?](https://premierconnectai.com/guides/royalty-owner-calls/): Which calls an agent can take, the Texas payment rules, and what stays with a person.
 - [Is there software or a service that speeds up pulling deeds and running title?](https://premierconnectai.com/guides/deeds-and-title-run-sheets/): What AI can read, what a landman still signs, and how to test a tool on a tract you know.
+- [Which companies build AI for oil and gas? An honest guide](https://premierconnectai.com/guides/companies-that-build-ai-for-oil-and-gas/): Eight companies, what each says it does, who it fits, and what to ask before you sign. We are one of them.
 - [How do AI search visibility firms compare?](https://premierconnectai.com/compare/ai-search-visibility-firms/): Eight firms and us, using facts from each firm's own website.
 - [AEO and GEO firms for oil and gas companies, compared](https://premierconnectai.com/compare/oil-and-gas/): Who serves operators, mineral buyers and royalty companies.
 - [Hire an agency or build on StackAI? AI agents for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/): When to build it yourself on a platform, and when to bring in a firm.
