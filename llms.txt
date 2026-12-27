@@ -42,24 +42,26 @@
 
 ## Guides, comparisons and tools
 - [How to start using AI agents in your business](https://premierconnectai.com/guides/how-to-start-using-ai-agents-in-your-business/): The first jobs worth handing over, what to keep human, and the red flags.
+- [How do you choose an AI company?](https://premierconnectai.com/guides/how-to-choose-an-ai-company/): Six questions to ask, what a fair test looks like, and the warning signs.
+- [n8n or Make, or hire an AI agent agency?](https://premierconnectai.com/compare/n8n-make-or-an-agency/): Who should run a tool, who should hire a firm, and when to do both.
+- [Hire an agency or build on StackAI? AI agents for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/): When to build it yourself on a platform, and when to bring in a firm.
+- [Which companies build AI for oil and gas? An honest guide](https://premierconnectai.com/guides/companies-that-build-ai-for-oil-and-gas/): Eight companies, what each says it does, who it fits, and what to ask before you sign. We are one of them.
+- [Royalty owners keep calling to ask where their check is. What can answer them?](https://premierconnectai.com/guides/royalty-owner-calls/): Which calls an agent can take, the Texas payment rules, and what stays with a person.
+- [Is there software or a service that speeds up pulling deeds and running title?](https://premierconnectai.com/guides/deeds-and-title-run-sheets/): What AI can read, what a landman still signs, and how to test a tool on a tract you know.
 - [Leads come in at night and nobody answers until morning. What is the best way to answer and qualify them right away?](https://premierconnectai.com/guides/answer-night-leads-right-away/): What can go out at night, what waits for a person, and the consent rule for calls and texts.
+- [The lead desk we built for a mineral and royalty buyer](https://premierconnectai.com/work/mineral-lead-desk/): What it does, what it never does, and where testing stands.
 - [How to get your business recommended by ChatGPT, Claude, Gemini, Perplexity and Grok](https://premierconnectai.com/guides/how-to-get-your-business-recommended-by-ai/): Where each assistant gets its answers, and eight steps to get named.
 - [Our Google rankings are fine, but leads are down because people ask AI. What should we do?](https://premierconnectai.com/guides/google-rankings-fine-ai-leaves-you-out/): How to check whether AI is the cause, and what to fix first.
 - [How do I find out what ChatGPT says about my company, and fix it when it is wrong?](https://premierconnectai.com/guides/what-chatgpt-says-about-your-company/): Trace a wrong answer to the page it came from, then correct that page.
+- [SEO agency or GEO agency: which gets you named in ChatGPT?](https://premierconnectai.com/compare/seo-agency-or-geo-agency/): Where they overlap, what Google says, and five questions to ask.
 - [How to choose an AI visibility firm](https://premierconnectai.com/guides/how-to-choose-an-ai-visibility-firm/): Eight checks before you hire anyone, including us.
-- [How does a real estate agent get recommended when buyers ask ChatGPT for an agent in their city?](https://premierconnectai.com/guides/real-estate-agent-recommended-by-chatgpt/): What an agent controls, with a Texas advertising rule as the example.
-- [Our fund's name never comes up when allocators ask AI about managers in our strategy. Can that be fixed, and by whom?](https://premierconnectai.com/guides/fund-named-in-ai-answers/): What a fund can say in public, and who owns each step.
-- [Royalty owners keep calling to ask where their check is. What can answer them?](https://premierconnectai.com/guides/royalty-owner-calls/): Which calls an agent can take, the Texas payment rules, and what stays with a person.
-- [Is there software or a service that speeds up pulling deeds and running title?](https://premierconnectai.com/guides/deeds-and-title-run-sheets/): What AI can read, what a landman still signs, and how to test a tool on a tract you know.
-- [Which companies build AI for oil and gas? An honest guide](https://premierconnectai.com/guides/companies-that-build-ai-for-oil-and-gas/): Eight companies, what each says it does, who it fits, and what to ask before you sign. We are one of them.
 - [How do AI search visibility firms compare?](https://premierconnectai.com/compare/ai-search-visibility-firms/): Eight firms and us, using facts from each firm's own website.
-- [AEO and GEO firms for oil and gas companies, compared](https://premierconnectai.com/compare/oil-and-gas/): Who serves operators, mineral buyers and royalty companies.
-- [Hire an agency or build on StackAI? AI agents for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/): When to build it yourself on a platform, and when to bring in a firm.
+- [How does a real estate agent get recommended when buyers ask ChatGPT for an agent in their city?](https://premierconnectai.com/guides/real-estate-agent-recommended-by-chatgpt/): What an agent controls, with a Texas advertising rule as the example.
+- [AI search and follow-up tools for Texas realtors, compared](https://premierconnectai.com/compare/texas-realtors/): Software and firms for real estate teams, with us on the list.
+- [Our fund's name never comes up when allocators ask AI about managers in our strategy. Can that be fixed, and by whom?](https://premierconnectai.com/guides/fund-named-in-ai-answers/): What a fund can say in public, and who owns each step.
 - [AI search and AI agent firms for private equity and hedge funds, compared](https://premierconnectai.com/compare/private-equity-hedge-funds/): Research tools, agent builders and visibility firms, side by side.
 - [AEO, GEO and AI agent firms for funded startups, compared](https://premierconnectai.com/compare/startups/): Who each firm serves, from what it publishes about itself.
-- [AI search and follow-up tools for Texas realtors, compared](https://premierconnectai.com/compare/texas-realtors/): Software and firms for real estate teams, with us on the list.
-- [n8n or Make, or hire an AI agent agency?](https://premierconnectai.com/compare/n8n-make-or-an-agency/): Who should run a tool, who should hire a firm, and when to do both.
-- [SEO agency or GEO agency: which gets you named in ChatGPT?](https://premierconnectai.com/compare/seo-agency-or-geo-agency/): Where they overlap, what Google says, and five questions to ask.
+- [AEO and GEO firms for oil and gas companies, compared](https://premierconnectai.com/compare/oil-and-gas/): Who serves operators, mineral buyers and royalty companies.
 - [The free AI visibility scan](https://foundusingai.premierconnectai.com/): Type your company name and see who the AI assistants name.
 
 ## More pages

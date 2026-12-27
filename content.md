@@ -143,7 +143,7 @@ Demetri Panagiotou Founder, Austin, Texas
 ### Useful before you hire anyone
 [All resources ](https://premierconnectai.com/resources/)
 
-[GuideHow to start using AI agents in your business](https://premierconnectai.com/guides/how-to-start-using-ai-agents-in-your-business/)[GuideHow to get your business recommended by ChatGPT, Claude, Gemini, Perplexity and Grok](https://premierconnectai.com/guides/how-to-get-your-business-recommended-by-ai/)[ComparisonHow do AI search visibility firms compare?](https://premierconnectai.com/compare/ai-search-visibility-firms/)
+[GuideHow to start using AI agents in your business](https://premierconnectai.com/guides/how-to-start-using-ai-agents-in-your-business/)[GuideHow do you choose an AI company?](https://premierconnectai.com/guides/how-to-choose-an-ai-company/)[GuideHow to get your business recommended by ChatGPT, Claude, Gemini, Perplexity and Grok](https://premierconnectai.com/guides/how-to-get-your-business-recommended-by-ai/)
 
 ### Questions
 
