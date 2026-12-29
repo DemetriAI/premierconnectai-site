@@ -189,12 +189,10 @@ a:hover>b>.ic path,.acc button:hover .ic path{animation:drw .9s var(--e) both}a:
 .mq li::after{content:"";width:.62em;height:.62em;background:url(mark.webp) center/contain no-repeat;margin:0 .4em}
 .mq button{background:none;border:0;padding:0;font:inherit;letter-spacing:inherit;line-height:inherit;color:inherit;cursor:pointer;transition:opacity .3s,color .3s}.mq.pick button{opacity:.32}.mq.pick button.on,.mq button:hover{opacity:1!important}
 .two2{margin-top:10px}.two2 li{font-size:clamp(22px,2.6vw,42px);font-weight:400;letter-spacing:-.02em;color:#8fa0b8;line-height:1.5}
-/* the cursor */
-.cur{position:fixed;left:0;top:0;z-index:90;width:38px;height:38px;margin:-19px 0 0 -19px;border:1.500px solid #fff;border-radius:19px;pointer-events:none;mix-blend-mode:difference;opacity:0;transition:opacity .25s,background .25s}.cur.v{opacity:1}.cur.hit{background:rgba(255,255,255,.12)}
 .mag{will-change:transform}
 .peek{position:fixed;left:0;top:0;z-index:80;width:290px;background:var(--navy);color:#fff;border-radius:12px;padding:26px;pointer-events:none;opacity:0;transition:opacity .22s;box-shadow:0 40px 70px -30px rgba(13,22,38,.6)}.peek.v{opacity:1}.peek .ic{width:84px;height:84px;stroke-width:2;margin-bottom:20px}.peek .ic path{animation:drw 1.100s var(--e) both}.peek .ic path:nth-child(2){animation-delay:.15s}.peek .ic path:nth-child(n+3){animation-delay:.3s}
 .peek li{display:flex;gap:12px;align-items:center;padding:7px 0;font-size:17px;animation:up .6s var(--e) both}.peek li:nth-child(1){animation-delay:.25s}.peek li:nth-child(2){animation-delay:.42s}.peek li:nth-child(3){animation-delay:.59s}.peek li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--o);flex:none}@keyframes up{from{opacity:0;transform:translateY(12px)}}
-@media(hover:none),(max-width:900px){.cur,.peek{display:none}}
+@media(hover:none),(max-width:900px){.peek{display:none}}
 /* the founder */
 .me2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(36px,6vw,104px);align-items:center}.me2 img{width:100%;height:auto;border-radius:10px}.me2 blockquote{font-size:clamp(38px,4.9vw,76px)}
 .scan input{font-size:18px}.scan .bad,.scan input[aria-invalid=true]{border-color:#c2410c}
