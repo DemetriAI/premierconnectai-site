@@ -46,6 +46,7 @@
 - [n8n or Make, or hire an AI agent agency?](https://premierconnectai.com/compare/n8n-make-or-an-agency/): Who should run a tool, who should hire a firm, and when to do both.
 - [Hire an agency or build on StackAI? AI agents for an oil and gas back office](https://premierconnectai.com/compare/agency-vs-stackai-oil-and-gas/): When to build it yourself on a platform, and when to bring in a firm.
 - [Which companies build AI for oil and gas? An honest guide](https://premierconnectai.com/guides/companies-that-build-ai-for-oil-and-gas/): Eight companies, what each says it does, who it fits, and what to ask before you sign. We are one of them.
+- [Who builds AI agents in Austin, Texas?](https://premierconnectai.com/guides/who-builds-ai-agents-in-austin-texas/): Four Austin firms, which job each one fits, and how to check a firm before you hire it.
 - [Who does AI consulting for oil and gas companies in Texas?](https://premierconnectai.com/guides/ai-consulting-for-oil-and-gas-in-texas/): Four Texas firms, which job each one fits, and how to check a firm before you hire it.
 - [Which AI should a mineral or royalty company use?](https://premierconnectai.com/guides/which-ai-for-a-mineral-or-royalty-company/): What to buy for title, deals and owner questions, and when to have something built.
 - [Which office work can AI take over, and what should stay with people?](https://premierconnectai.com/guides/which-office-work-can-ai-take-over/): Seven office jobs, what AI can do in each, and what should never run without a person.
