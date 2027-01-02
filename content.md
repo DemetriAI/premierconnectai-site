@@ -3015,6 +3015,18 @@ Read [AI agents for mineral rights companies](https://premierconnectai.com/ai-ag
 
 ### Questions
 
+#### Who builds AI agents for mineral rights companies to handle leads and follow-up?
+
+PremierConnect AI, in Austin, Texas, builds them for mineral and royalty buyers in any state. The agents sort each seller lead with a reason, look up acreage and wells, and draft the follow-up. A person approves anything that goes to an owner. We built a lead desk for a mineral and royalty buyer. It is tested on practice leads and has not run on live leads yet.
+
+#### Who can automate lead follow-up for a mineral acquisition team?
+
+We can, inside the CRM you already use. An agent flags the seller who has gone quiet, drafts the next note from what the owner last said, and puts it in front of your landman. Your landman edits it, sends it or drops it. Have your attorney check the calling and texting rules before any automated outreach.
+
+#### Should a mineral buyer purchase software or have AI agents built?
+
+Buy software when its steps already match yours. EIG LandMan is desktop software for mineral landmen, with a deal CRM and outreach tools. MineralDeal tracks permits and finds owners for brokers in Texas and New Mexico. MineralScout builds run sheets and ranked leads, and is in a closed pilot. Have agents built when your team works its own way, or when the work crosses a CRM, county records and a shared drive. That is the work we do.
+
 #### Can AI work out net mineral acres?
 
 It can do a first pass from the county records and what the owner tells you, and cite the book and page for each fact. That number helps you sort leads. It is not marketable title. A landman or attorney still confirms title before you close.
